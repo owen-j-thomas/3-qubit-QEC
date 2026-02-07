@@ -2,6 +2,8 @@
 
 ## Overview
 
+This project contains code I used to work on my coursework "Quantum Error Correction with the Three-Qubit Repetition Code". The paper is attached as part of this repository.
+
 Quantum information stored as a qubit is inherently unstable, and prone to error. The key idea behind quantum error correction (QEC) is that we may encode information to protect it from noise, allowing us to detect when an error has occured (in this context an unintentional bit-flip) and allowing us to decode this error to retrieve our initial state.
 
 ## Classical Error Correction
